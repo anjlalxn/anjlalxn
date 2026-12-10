@@ -37,7 +37,7 @@
     </td>
     <td align="center" width="190" valign="top">
       📚<br /><b>bibliotheca</b><br />
-      <sub>library management system in laravel<br /><i>figma dashboard, borrowing, testing</i></sub>
+      <sub>library management system in laravel<br /><i>figma dashboard, openlibrary api, testing</i></sub>
     </td>
     <td align="center" width="190" valign="top">
       🕯️<br /><b>cryptica</b><br />
