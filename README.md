@@ -17,7 +17,7 @@
       <b>₊˚⊹ ᰔ wip:</b> archeion ⛈️<br />
       <b>₊˚⊹ ᰔ likes:</b> UI/UX 🫧<br />
       <b>₊˚⊹ ᰔ studying:</b> BSIT @ Tarlac State U 🎓<br />
-      <b>₊˚⊹ ᰔ looking for:</b> OJT in multimedia, UI/UX, QA, or IT support 💌<br />
+      <b>₊˚⊹ ᰔ currently:</b> OJT in multimedia and social media 💌<br />
       <b>₊˚⊹ ᰔ personal works:</b> <a href="https://github.com/crimsoncrows">@crimsoncrows</a> 🌷<br />
       <br />
       <code>⋆.ೃ࿔*:･ watering commits daily ☂︎</code>
